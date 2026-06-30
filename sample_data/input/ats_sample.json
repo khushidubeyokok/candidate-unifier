@@ -1,0 +1,35 @@
+{
+  "candidate_id": "ATS-1001",
+  "full_name": "Ananya Rao",
+  "emails": ["ananya.rao@example.com"],
+  "phones": ["9876543210"],
+  "current_company": "TechNova Solutions",
+  "title": "Senior Backend Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "years_experience": 6,
+  "skills": ["python", "django", "postgres", "aws"],
+  "experience": [
+    {
+      "company": "TechNova Solutions",
+      "title": "Senior Backend Engineer",
+      "start": "2021-04",
+      "end": null,
+      "summary": "Leading backend platform team for payments infra."
+    },
+    {
+      "company": "ByteWorks",
+      "title": "Backend Engineer",
+      "start": "2018-06",
+      "end": "2021-03",
+      "summary": "Built internal tooling and APIs."
+    }
+  ],
+  "education": [
+    {
+      "institution": "RV College of Engineering",
+      "degree": "B.E.",
+      "field": "Computer Science",
+      "end_year": 2018
+    }
+  ]
+}

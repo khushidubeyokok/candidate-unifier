@@ -1,0 +1,8 @@
+{
+  "candidates": [
+    { "source_type": "ats", "path": "sample_data/input/ats_sample.json" },
+    { "source_type": "recruiter_notes", "path": "sample_data/input/recruiter_notes_sample.txt" },
+    { "source_type": "ats", "path": "sample_data/input/ats_sample_2_unrelated.json" },
+    { "source_type": "ats", "path": "sample_data/input/garbage_sample.json" }
+  ]
+}

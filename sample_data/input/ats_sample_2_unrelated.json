@@ -1,0 +1,28 @@
+{
+  "candidate_id": "ATS-1002",
+  "full_name": "Rohan Mehta",
+  "emails": ["rohan.mehta@example.com"],
+  "phones": ["9123456780"],
+  "current_company": "DataForge Inc",
+  "title": "Data Engineer",
+  "location": "Pune, Maharashtra, India",
+  "years_experience": 3,
+  "skills": ["sql", "spark", "py"],
+  "experience": [
+    {
+      "company": "DataForge Inc",
+      "title": "Data Engineer",
+      "start": "2023-01",
+      "end": null,
+      "summary": "Owns ETL pipelines for analytics warehouse."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Pune Institute of Technology",
+      "degree": "B.Tech",
+      "field": "Information Technology",
+      "end_year": 2022
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Recruiter Notes — Ananya Rao
+Sourced via LinkedIn outreach, 2026-05-12
+
+Spoke with Ananya today, very strong candidate. Currently Senior Backend Engineer
+at TechNova Solutions in Bangalore. She mentioned she's been there since April 2021.
+Before that she was at ByteWorks as a Backend Engineer.
+
+Contact: ananya.rao@example.com, also reachable on +91-9876543210.
+Alt phone she gave me: (987) 654-3299 — said this one's better for evenings.
+
+She's strong in Python, Django, AWS, and has been picking up some ML work recently
+(mentioned a recommendation-systems side project). Has a B.E. in Computer Science.
+
+Headline she uses on her profile: "Senior Backend Engineer @ TechNova | Payments Infra"
+
+Portfolio: ananyarao.dev
+GitHub: github.com/ananyarao
+
+Seems like a great fit for the Staff Engineer req. Following up next week.
